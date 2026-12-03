@@ -1,0 +1,13 @@
+Hello, world!
+ leading space
+trailing space 
+two  spaces and   three
+tabs\there
+line one\nline two
+\n\nleading newlines
+Café crème brûlée — naïve Zoë
+日本語のテキスト
+emoji 😀 and 🚀
+numbers 1234567890 3.14159
+<s> literal control text </s>
+x
